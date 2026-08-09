@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# Node / 前端
+node_modules/
+frontend/dist/
+npm-debug.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# 构建产物
+*.egg
+build/
+dist/
+
+# 环境变量与密钥
+.env
+.env.local
+.env.*.local
+
+# 上传的数据库文件（用户数据，不应提交）
+*.db
+*.sqlite
+*.sqlite3
+# 但保留示例数据库
+!sample.db
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# uv 缓存
+.lock
+CACHEDIR.TAG
